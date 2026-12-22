@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/sms",
+    "name": "pengdeyou/phpboot-sms",
     "description": "phpboot-sms —— 短信统一抽象：验证码语义、状态映射、校验（零依赖，对齐家族 SMS-BEHAVIOR 规范 S01~S20）",
     "type": "library",
     "license": "MIT",
