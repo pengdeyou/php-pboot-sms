@@ -1,0 +1,44 @@
+{
+    "name": "phpboot/sms",
+    "description": "phpboot-sms —— 短信统一抽象：验证码语义、状态映射、校验（零依赖，对齐家族 SMS-BEHAVIOR 规范 S01~S20）",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "sms",
+        "verification-code",
+        "status-mapping",
+        "zero-dependency"
+    ],
+    "homepage": "https://github.com/pengdeyou/php-pboot-sms",
+    "authors": [
+        {
+            "name": "Dayu",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PbootSms\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PbootSms\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
